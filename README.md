@@ -95,15 +95,15 @@ Jangan pakai `root`. APM hanya perlu baca semua tabel `sik` dan menulis ke tabel
 
 ```sql
 CREATE USER 'apm'@'<IP server APM>' IDENTIFIED BY '<password kuat>';
-GRANT SELECT ON sik.* TO 'apm'@'<IP server APM>';
-GRANT INSERT, DELETE ON sik.reg_periksa TO 'apm'@'<IP server APM>';
-GRANT INSERT, DELETE ON sik.bridging_sep TO 'apm'@'<IP server APM>';
-GRANT INSERT, DELETE ON sik.rujuk_masuk TO 'apm'@'<IP server APM>';
-GRANT INSERT, DELETE ON sik.bpjs_prb TO 'apm'@'<IP server APM>';
-GRANT INSERT, DELETE ON sik.referensi_mobilejkn_bpjs_taskid TO 'apm'@'<IP server APM>';
-GRANT UPDATE ON sik.referensi_mobilejkn_bpjs TO 'apm'@'<IP server APM>';
-GRANT UPDATE ON sik.reg_periksa TO 'apm'@'<IP server APM>';
-GRANT UPDATE ON sik.pasien TO 'apm'@'<IP server APM>';
+GRANT SELECT ON data.* TO 'apm'@'<IP server APM>';
+GRANT INSERT, DELETE ON data.reg_periksa TO 'apm'@'<IP server APM>';
+GRANT INSERT, DELETE ON data.bridging_sep TO 'apm'@'<IP server APM>';
+GRANT INSERT, DELETE ON data.rujuk_masuk TO 'apm'@'<IP server APM>';
+GRANT INSERT, DELETE ON data.bpjs_prb TO 'apm'@'<IP server APM>';
+GRANT INSERT, DELETE ON data.referensi_mobilejkn_bpjs_taskid TO 'apm'@'<IP server APM>';
+GRANT UPDATE ON data.referensi_mobilejkn_bpjs TO 'apm'@'<IP server APM>';
+GRANT UPDATE ON data.reg_periksa TO 'apm'@'<IP server APM>';
+GRANT UPDATE ON data.pasien TO 'apm'@'<IP server APM>';
 ```
 
 Bila trigger di `sik` menulis ke tabel lain, tambahkan hak untuk tabel itu (pesan error MySQL menyebut nama tabelnya).
